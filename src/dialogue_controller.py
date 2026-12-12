@@ -6,7 +6,7 @@ Explicitly governs two bounded service workflows:
 
 States:
   IDLE -> COLLECTING_SLOTS -> CHECKING_POLICY -> AWAITING_CONFIRMATION -> EXECUTING -> COMPLETED
-                                                                      \-> CANCELLED
+                                                                      \\-> CANCELLED
   (Supports interruption to policy_info_query / request_status_lookup while preserving paused workflow slots.)
 """
 from __future__ import annotations
