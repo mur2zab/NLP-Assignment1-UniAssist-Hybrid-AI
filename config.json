@@ -1,0 +1,33 @@
+{
+  "project_name": "UniAssist - Hybrid Conversational AI Assistant",
+  "domain": "University Student Services Desk",
+  "llm_backend": "local_structured_fallback",
+  "optional_openai_env_vars": {
+    "base_url": "UNIASSIST_LLM_BASE_URL",
+    "api_key": "UNIASSIST_LLM_API_KEY",
+    "model": "UNIASSIST_LLM_MODEL"
+  },
+  "rag": {
+    "chunk_size_words": 95,
+    "chunk_overlap_words": 20,
+    "top_k": 3,
+    "min_relevance_score": 0.16,
+    "svd_components": 16,
+    "memory_window_turns": 3,
+    "alpha_tfidf": 0.45,
+    "alpha_bm25": 0.35,
+    "alpha_dense_svd": 0.20
+  },
+  "tools": {
+    "db_path": "data/uniassist.db",
+    "max_retries": 2,
+    "timeout_seconds": 2.0,
+    "require_confirmation_for_writes": true,
+    "enable_idempotency": true
+  },
+  "dialogue": {
+    "max_invalid_attempts": 3,
+    "allow_slot_carryover": true,
+    "allow_interrupt_and_resume": true
+  }
+}

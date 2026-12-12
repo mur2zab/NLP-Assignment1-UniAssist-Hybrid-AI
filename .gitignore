@@ -1,0 +1,23 @@
+# Python & Virtualenv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Secrets / credentials (NEVER commit)
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Packaged submission archive (built locally, not committed)
+*.zip
