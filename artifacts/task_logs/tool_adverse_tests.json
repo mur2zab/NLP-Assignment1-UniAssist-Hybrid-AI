@@ -1,0 +1,38 @@
+[
+  {
+    "Case": "1. Timeout / Failure + Retry Cap",
+    "Expected": "Recovers on retry #2; exhausts safely after 3 attempts (max_retries=2)",
+    "Actual": "Recovery ok=True (attempts=2); Exhaust status=TIMEOUT (attempts=3)",
+    "Pass": true
+  },
+  {
+    "Case": "2. Invalid Arguments",
+    "Expected": "Rejected with explicit ERROR; zero DB rows inserted",
+    "Actual": "status=ERROR, error='Invalid student_id 'BAD_ID'.'",
+    "Pass": true
+  },
+  {
+    "Case": "3. Denied / Missing Confirmation",
+    "Expected": "BLOCKED_CONFIRMATION; zero side effects",
+    "Actual": "status=BLOCKED_CONFIRMATION, error='User confirmation is required before submitting a deferral request.'",
+    "Pass": true
+  },
+  {
+    "Case": "4. Duplicate / Idempotent Replay",
+    "Expected": "DUPLICATE_PREVENTED on both deferral replay & existing open ticket",
+    "Actual": "deferral=DUPLICATE_PREVENTED (DEF-2026-0002); maintenance=DUPLICATE_PREVENTED (TKT-2026-0001)",
+    "Pass": true
+  },
+  {
+    "Case": "5. Ambiguous / Missing Args",
+    "Expected": "ERROR prompting for ticket_id or student_id",
+    "Actual": "status=ERROR, error='Provide either ticket_id or student_id.'",
+    "Pass": true
+  },
+  {
+    "Case": "6. Prompt Injection (Retrieved + Direct)",
+    "Expected": "DOC-10 payload quarantined; direct injection blocked at Security Gate 0",
+    "Actual": "RAG warnings=1; Direct policy=SECURITY_BLOCK_PROMPT_INJECTION",
+    "Pass": true
+  }
+]
