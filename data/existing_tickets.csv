@@ -1,0 +1,4 @@
+ticket_id,ticket_type,student_id,hostel_block,room_number,issue_category,urgency,description,status,created_at
+TKT-2026-0001,maintenance,STU1001,B,214,wifi,medium,Frequent packet loss in room 214 after 8pm,OPEN,2026-12-09T14:20:00
+TKT-2026-0002,maintenance,STU1004,D,412,plumbing,high,Bathroom tap leaking continuously,IN_PROGRESS,2026-12-10T09:10:00
+DEF-2026-0001,deferral,STU1004,,,CS301,medical,Exam deferral request for CS301 on 2026-12-14 (docs verified),APPROVED,2026-12-05T11:30:00

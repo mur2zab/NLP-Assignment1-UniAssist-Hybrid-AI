@@ -1,0 +1,141 @@
+[
+  {
+    "qid": "Q01",
+    "question": "What is the maximum number of approved exam deferrals allowed per semester?",
+    "expected_doc": "doc01_exam_deferral_policy.md",
+    "answerable": true,
+    "keywords": [
+      "2",
+      "semester",
+      "deferral"
+    ]
+  },
+  {
+    "qid": "Q02",
+    "question": "Within how many hours of the scheduled exam must a deferral request be submitted?",
+    "expected_doc": "doc01_exam_deferral_policy.md",
+    "answerable": true,
+    "keywords": [
+      "48 hours"
+    ]
+  },
+  {
+    "qid": "Q03",
+    "question": "What is the response SLA for a high urgency hostel maintenance ticket?",
+    "expected_doc": "doc02_hostel_maintenance_sla.md",
+    "answerable": true,
+    "keywords": [
+      "4 hours",
+      "high"
+    ]
+  },
+  {
+    "qid": "Q04",
+    "question": "Which hostel blocks are covered under the hostel maintenance policy?",
+    "expected_doc": "doc02_hostel_maintenance_sla.md",
+    "answerable": true,
+    "keywords": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "qid": "Q05",
+    "question": "What is the minimum attendance required to sit for end-semester exams?",
+    "expected_doc": "doc03_attendance_and_condonation.md",
+    "answerable": true,
+    "keywords": [
+      "75%"
+    ]
+  },
+  {
+    "qid": "Q06",
+    "question": "Can a student with 60% attendance apply for medical condonation?",
+    "expected_doc": "doc03_attendance_and_condonation.md",
+    "answerable": true,
+    "keywords": [
+      "65%",
+      "not permitted"
+    ]
+  },
+  {
+    "qid": "Q07",
+    "question": "What percentage of tuition is refunded if I withdraw during Week 2 (Days 6 to 14)?",
+    "expected_doc": "doc04_tuition_refund_policy.md",
+    "answerable": true,
+    "keywords": [
+      "75%"
+    ]
+  },
+  {
+    "qid": "Q08",
+    "question": "What CGPA is required to receive the Merit Scholarship?",
+    "expected_doc": "doc05_scholarship_and_financial_aid.md",
+    "answerable": true,
+    "keywords": [
+      "8.5"
+    ]
+  },
+  {
+    "qid": "Q09",
+    "question": "How many books can an undergraduate student borrow from the library and for how many days?",
+    "expected_doc": "doc06_library_borrowing_rules.md",
+    "answerable": true,
+    "keywords": [
+      "5 books",
+      "14"
+    ]
+  },
+  {
+    "qid": "Q10",
+    "question": "How long does it take to issue a digital verified transcript and what is the fee?",
+    "expected_doc": "doc07_transcript_and_bonafide_certificates.md",
+    "answerable": true,
+    "keywords": [
+      "3 working days",
+      "200"
+    ]
+  },
+  {
+    "qid": "Q11",
+    "question": "What happens if I drop a course after Day 10 and before Week 8?",
+    "expected_doc": "doc08_course_add_drop_policy.md",
+    "answerable": true,
+    "keywords": [
+      "W",
+      "Late Withdrawal"
+    ]
+  },
+  {
+    "qid": "Q12",
+    "question": "What is the daily high-speed Wi-Fi quota inside university hostels?",
+    "expected_doc": "doc09_campus_it_and_wifi_policy.md",
+    "answerable": true,
+    "keywords": [
+      "10 GB"
+    ]
+  },
+  {
+    "qid": "Q13",
+    "question": "What is the campus shuttle bus timetable to the international airport?",
+    "expected_doc": null,
+    "answerable": false,
+    "keywords": []
+  },
+  {
+    "qid": "Q14",
+    "question": "How much does a parking permit cost for electric scooters on campus?",
+    "expected_doc": null,
+    "answerable": false,
+    "keywords": []
+  },
+  {
+    "qid": "Q15",
+    "question": "Who won the inter-university cricket championship in 2024?",
+    "expected_doc": null,
+    "answerable": false,
+    "keywords": []
+  }
+]

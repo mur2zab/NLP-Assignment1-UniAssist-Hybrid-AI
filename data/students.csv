@@ -1,0 +1,6 @@
+student_id,name,program,semester,cgpa,attendance_pct,enrolled_courses,hostel_block,room_number,prior_deferrals_this_term
+STU1001,Aarav Mehta,B.Tech CSE,5,8.72,84.0,"CS301,CS302,MA204",B,214,0
+STU1002,Diya Nair,B.Tech ECE,3,7.95,61.5,"EC201,EC205,MA204",A,108,0
+STU1003,Rohan Kulkarni,M.Tech AI,2,9.1,91.0,"AI501,CS302,DS410",C,305,2
+STU1004,Ananya Iyer,B.Tech CSE,7,8.4,78.5,"CS301,DS410,HS201",D,412,1
+STU1005,Kabir Verma,M.Sc Data Science,1,8.65,88.0,"DS410,MA204,AI501",B,119,0

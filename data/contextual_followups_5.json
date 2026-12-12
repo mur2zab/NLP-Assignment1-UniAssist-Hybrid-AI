@@ -1,0 +1,56 @@
+[
+  {
+    "cid": "CF01",
+    "description": "Pronoun resolution ('it') referring to Merit Scholarship",
+    "history_turn": "What are the eligibility criteria for the Merit Scholarship?",
+    "followup_query": "How is it renewed each academic year?",
+    "expected_doc": "doc05_scholarship_and_financial_aid.md",
+    "expected_keywords": [
+      "8.2",
+      "75%",
+      "automatic"
+    ]
+  },
+  {
+    "cid": "CF02",
+    "description": "Pronoun resolution ('they' / 'them') referring to postgraduate students and library books",
+    "history_turn": "Tell me about library borrowing rules for postgraduate students.",
+    "followup_query": "How many can they borrow and for how long?",
+    "expected_doc": "doc06_library_borrowing_rules.md",
+    "expected_keywords": [
+      "8 books",
+      "21"
+    ]
+  },
+  {
+    "cid": "CF03",
+    "description": "Omitted entity ('that fee') referring to sealed physical transcript",
+    "history_turn": "How many working days does a sealed physical official transcript take?",
+    "followup_query": "And what is the fee for it?",
+    "expected_doc": "doc07_transcript_and_bonafide_certificates.md",
+    "expected_keywords": [
+      "500"
+    ]
+  },
+  {
+    "cid": "CF04",
+    "description": "Prior-turn reference ('that case') referring to attendance condonation below 65%",
+    "history_turn": "What is the minimum attendance required for condonation?",
+    "followup_query": "What is the processing fee for non-medical cases?",
+    "expected_doc": "doc03_attendance_and_condonation.md",
+    "expected_keywords": [
+      "1,000"
+    ]
+  },
+  {
+    "cid": "CF05",
+    "description": "Stale/irrelevant memory contamination probe after topic switch",
+    "history_turn": "What is the hostel Wi-Fi daily high-speed quota?",
+    "followup_query": "What is the tuition refund percentage after Day 28?",
+    "expected_doc": "doc04_tuition_refund_policy.md",
+    "expected_keywords": [
+      "0%",
+      "28"
+    ]
+  }
+]
